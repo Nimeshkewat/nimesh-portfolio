@@ -13,14 +13,20 @@ export function ProjectCard({
   return (
     <Reveal className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
       <div className={`${reverse ? "md:order-2" : ""}`}>
-        <div className="group relative rounded-lg border border-border light:border-border-light overflow-hidden bg-surface light:bg-surface-light">
+        <a
+          href={project.liveUrl}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`Visit ${project.title} live demo`}
+          className="group block relative rounded-lg border border-border light:border-border-light overflow-hidden bg-surface light:bg-surface-light"
+        >
           <img
             src={project.image}
             alt={`${project.title} preview screenshot`}
             className="w-full h-auto transition-transform duration-500 group-hover:scale-[1.02]"
             loading="lazy"
           />
-        </div>
+        </a>
       </div>
 
       <div className={`${reverse ? "md:order-1" : ""}`}>
