@@ -50,9 +50,9 @@ export function Hero() {
             variants={item}
             className="mt-6 max-w-xl text-base sm:text-lg text-muted light:text-muted-light leading-relaxed"
           >
-            {site.role} specializing in React, TypeScript, Node.js, Express, and
-            MongoDB. I build scalable applications from frontend interfaces to
-            backend APIs and deployment.
+            {site.role} specializing in React, TypeScript, Node.js, Express,
+            PostgreSQL, and MongoDB. I build scalable applications from frontend
+            interfaces to backend APIs and deployment.
           </motion.p>
 
           <motion.div
